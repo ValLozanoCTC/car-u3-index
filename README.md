@@ -1,0 +1,10 @@
+# Repositorio Unidad 3
+Índice del código visto en clase de cada sesión de la Unidad 3.
+
+## Índice
+
+- [Sesión 42](https://github.com/ValLozanoCTC/car-u3-s42)
+- [Sesión 43](https://github.com/ValLozanoCTC/car-u3-s43)
+- [Sesión 44](https://github.com/ValLozanoCTC/car-u3-s44)
+
+_+ChicasTEC 5 - Carabayllo Turno Mañana_
