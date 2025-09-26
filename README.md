@@ -8,5 +8,6 @@
 - [Sesión 44](https://github.com/ValLozanoCTC/car-u3-s44)
 - [Sesión 45](https://github.com/ValLozanoCTC/car-u3-s45)
 - [Sesión 46](https://github.com/ValLozanoCTC/car-u3-s46)
+- [Sesión 47](https://github.com/ValLozanoCTC/car-u3-s47)
 
 _+ChicasTEC 5 - Carabayllo Turno Mañana_
